@@ -64,7 +64,6 @@ class AatifWani:
 
 ### 🚀 Currently Working On
 
-- 🎓 **CS50x Final Project** — Harvard's flagship CS course
 - 🌐 **Web Development with Flask** — building full-stack web apps
 - 🧠 **Strengthening DSA & Problem Solving**
 - 🤖 **Exploring AI/ML & Data Science**
