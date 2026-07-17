@@ -108,7 +108,7 @@ class AatifWani:
 - 👥 Many-to-many "follow a mosque" system + claimable admin roles
 - 🛠️ Python · Flask · SQLite · Bootstrap · JavaScript
 
-📺 [Watch the demo](https://youtu.be/srVAiQLQXQ4) · 💻 [View source](https://github.com/Aatif-wani/MosqueConnect)
+ · 💻 [View source](https://github.com/Aatif-wani/MosqueConnect)
 
 ---
 
