@@ -74,10 +74,10 @@ class AatifWani:
 | Topic                     | Status         |
 |----------------------------|---------------|
 | 🎓 Harvard CS50x            | ✅ Completed   |
-| 🌐 Flask Web Development    | 🔄 In Progress |
-| 🗄️ SQL Databases            | ✅ Completed   |
-| ⚙️ JavaScript               | ✅ Completed   |
-| 🔧 Git & GitHub             | 🔄 In Progress |
+| 🌐 Flask Web Development    | ⚡ Advancing |
+| 🗄️ SQL Databases            | 🔥 Leveling Up   |
+| ⚙️ JavaScript               | 🧩 Refining & Scaling   |
+| 🔧 Git & GitHub             | 🔥 Leveling Up |
 | 🤖 Artificial Intelligence  | 🔄 In Progress |
 
 ---
