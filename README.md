@@ -124,24 +124,20 @@ class AatifWani:
 
 · 💻 [View source](https://github.com/Aatif-wani/whatsapp-followup-assistant)
 
-### 🎯 My Coding Journey
+ ### 🎯 My Coding Journey
 
 > *Every expert was once a beginner. This is where mine starts.*
 
-| Milestone                          | Status         |
-|-------------------------------------|---------------|
-| 🐍 Learned Python fundamentals      | ✅ Done        |
-| 💻 Completed CS50x (Harvard)        | ✅ Done        |
-| 🌐 Built first Flask web app        | ✅ Done        |
-| 🗃️ Mastered SQL & Databases         | 🔄 In Progress |
-| 🤝 First open-source contribution   | ⏳ Upcoming    |
-| 🏆 Solved 50+ DSA problems          | ⏳ Upcoming    |
-| 💼 Landed first internship          | 🎯 Goal        |
-| 🚀 Launched a startup               | 🌟 Dream       |
-
----
-
----
+| Milestone                    | Progress             | Status         |
+| ----------------------------- | --------------------- | -------------- |
+| Learned Python fundamentals   | `▰▰▰▰▰▰▰▰▰▰` | **DONE**       |
+| Completed CS50x (Harvard)     | `▰▰▰▰▰▰▰▰▰▰` | **DONE**       |
+| Built first Flask web app     | `▰▰▰▰▰▰▰▰▰▰` | **DONE**       |
+| Mastered SQL & Databases      | `▰▰▰▰▰▰▰▱▱▱` | **IN PROGRESS**|
+| First open-source contribution| `▰▰▱▱▱▱▱▱▱▱` | **UPCOMING**   |
+| AI and ML engineering         | `▰▱▱▱▱▱▱▱▱▱` | **UPCOMING**   |
+| Landed first internship       | `▱▱▱▱▱▱▱▱▱▱` | **GOAL**       |
+| Launched a startup            | `▱▱▱▱▱▱▱▱▱▱` | **DREAM**      |
 
 ### 💭 Quote of the Day
 
