@@ -137,7 +137,7 @@ class AatifWani:
 | First open-source contribution| `▰▰▱▱▱▱▱▱▱▱` | **UPCOMING**   |
 | AI and ML engineering         | `▰▱▱▱▱▱▱▱▱▱` | **UPCOMING**   |
 | Landed first internship       | `▱▱▱▱▱▱▱▱▱▱` | **GOAL**       |
-| Launched a startup            | `▱▱▱▱▱▱▱▱▱▱` | **DREAM**      |
+| Dive into Family Business     | `▱▱▱▱▱▱▱▱▱▱` | **UPCOMING**   |
 
 ### 💭 Quote of the Day
 
