@@ -111,6 +111,18 @@ class AatifWani:
  · 💻 [View source](https://github.com/Aatif-wani/MosqueConnect)
 
 ---
+---
+
+### 💬 Featured Project
+
+**[WhatsApp Follow-up Assistant](https://github.com/Aatif-wani/whatsapp-followup-assistant)** — a Chrome Extension (Manifest V3) that tracks WhatsApp Web conversations in both directions, reminding you to follow up on unanswered messages you sent and to reply to messages you haven't answered.
+
+- 🔔 Tracks unanswered messages in both directions
+- 🤖 AI-generated reply drafts using OpenAI's API
+- 📋 One-click insert into chat or copy to clipboard
+- 🛠️ TypeScript · Chrome Extension · Manifest V3
+
+· 💻 [View source](https://github.com/Aatif-wani/whatsapp-followup-assistant)
 
 ### 🎯 My Coding Journey
 
