@@ -173,18 +173,9 @@ Team Tabaq Ma:z built an English to Kashmiri translation pipeline with IndicTran
 
 > *Every expert was once a beginner. This is where mine starts.*
 
-| Milestone                        | Progress       | Status          |
-| -------------------------------- | -------------- | --------------- |
-| Learned Python fundamentals      | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
-| Completed CS50x (Harvard)        | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
-| Built first Flask web app        | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
-| Shipped a Chrome extension       | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
-| 3rd place at KATHE 2026          | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
-| Studied SQL & how databases work | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
-| Leveling up SQL databases        | `▰▰▰▰▰▰▰▱▱▱` | **IN PROGRESS** |
-| DSA in C++                       | `▰▰▱▱▱▱▱▱▱▱` | **DAILY GRIND** |
-| Deep learning with PyTorch       | `▰▱▱▱▱▱▱▱▱▱` | **UPCOMING**    |
-| First open-source contribution   | `▰▰▱▱▱▱▱▱▱▱` | **UPCOMING**    |
+<div align="center">
+  <img src="./profile/journey.svg" width="92%" alt="My coding journey" />
+</div>
 
 ---
 
@@ -195,7 +186,7 @@ Team Tabaq Ma:z built an English to Kashmiri translation pipeline with IndicTran
 </div>
 
 <div align="center">
-  <img src="./profile/contributions.svg" width="90%" alt="Daily contributions" />
+  <img src="./profile/activity.svg" width="92%" alt="Daily contributions" />
 </div>
 
 ---
