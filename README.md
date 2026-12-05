@@ -1,19 +1,26 @@
-[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:60a5fa&height=200&section=header&text=AATIF%20WANI&fontSize=80&fontColor=ffffff&fontAlignY=38&desc=CSE%20Student%20%40%20NIT%20Srinagar&descAlignY=58&descSize=20&animation=fadeIn)](https://github.com/Aatif-wani)
+<a href="https://github.com/Aatif-wani">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f2a,50:134e4a,100:0f766e&height=340&section=header&text=AATIF%20WANI&fontSize=88&fontColor=ffffff&fontAlignY=38&desc=B.Tech%20CSE%20%C2%B7%20NIT%20Srinagar%20%C2%B7%20Builder%20%C2%B7%20Hackathon%20Podium&descAlignY=60&descSize=22&animation=twinkling" alt="Aatif Wani" />
+</a>
 
 <div align="center">
 
-# Hi, I'm Aatif Wani 👋
+# 👋 Hey, I'm Aatif
 
-### B.Tech CSE @ NIT Srinagar · Building with Python, Flask & Web Tech
+### B.Tech CSE @ NIT Srinagar &emsp;•&emsp; 📍 Srinagar, J&K
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=500&color=3B82F6&center=true&vCenter=true&width=600&lines=CS50x+Student+%F0%9F%8E%93+NIT+Srinagar;Python+%7C+C+%7C+JavaScript+%7C+SQL;Building+one+project+at+a+time+%F0%9F%9A%80;Learn.+Build.+Improve.+Repeat.)](https://git.io/typing-svg)
+🐍 Python &emsp;&emsp;&emsp; ⚙️ C++ &emsp;&emsp;&emsp; 🟨 JavaScript &emsp;&emsp;&emsp; 🗄️ SQL
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=500&color=14B8A6&center=true&vCenter=true&width=640&lines=CS50x+Student+%F0%9F%8E%93+NIT+Srinagar;Python+%7C+C%2B%2B+%7C+JavaScript+%7C+SQL;Building+one+project+at+a+time+%F0%9F%9A%80;Learn.+Build.+Improve.+Repeat." alt="Typing animation" />
 
 <p>
-  <a href="https://linkedin.com/in/aatif-wani-57661737b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://github.com/Aatif-wani"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="mailto:aatifwani20@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Srinagar%2C_India-FF6B6B?style=for-the-badge&logo=googlemaps&logoColor=white" />
+  <a href="https://linkedin.com/in/aatif-wani-57661737b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/Aatif-wani"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;
+  <a href="mailto:aatifwani20@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Srinagar%2C_India-FF6B6B?style=for-the-badge&logo=googlemaps&logoColor=white" />&nbsp;&nbsp;&nbsp;
+  <img src="https://img.shields.io/badge/Open_to-Collaborations-4ADE80?style=for-the-badge" />
 </p>
+
+<img src="https://komarev.com/ghpvc/?username=Aatif-wani&color=blueviolet&style=for-the-badge&label=Profile+Views" alt="Profile Views" />
 
 </div>
 
@@ -24,18 +31,17 @@
 ```python
 class AatifWani:
     def __init__(self):
-        self.name       = "Aatif Wani"
-        self.education  = "B.Tech CSE @ NIT Srinagar"
-        self.location   = "Srinagar, Jammu & Kashmir 🇮🇳"
-        self.languages  = ["Python", "C", "JavaScript", "SQL"]
-        self.frameworks = ["Flask"]
-        self.focus      = "CS50x Final Project + Web Dev with Flask"
-        self.interests  = ["Software Development", "AI", "Startups", "Entrepreneurship"]
+        self.name         = "Aatif Wani"
+        self.education    = "B.Tech CSE @ NIT Srinagar (2025 - 2029)"
+        self.location     = "Srinagar, Jammu & Kashmir 🇮🇳"
+        self.languages    = ["Python", "C++", "C", "JavaScript", "SQL"]
+        self.frameworks   = ["Flask", "React", "PyTorch"]
+        self.achievements = ["CS50x Certified", "KATHE 2026 - 3rd Place"]
+        self.interests    = ["Software Development", "AI/ML", "Startups", "Entrepreneurship"]
 
     def future_goals(self):
         return [
             "🛠️  Build impactful products",
-            "🏢  Secure top internships",
             "🌍  Contribute to Open Source",
             "🚀  Launch my own startup",
         ]
@@ -48,135 +54,174 @@ class AatifWani:
 
 ### 🛠️ Tech Stack
 
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-</p>
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,flask,react,pytorch,numpy,sqlite,html,css,git,github,linux,vscode&theme=dark&perline=8" alt="Tech stack" />
+</div>
 
 ---
 
 ### 🚀 Currently Working On
 
-- 🌐 **Web Development with Flask** — building full-stack web apps
-- 🧠 **Strengthening DSA & Problem Solving**
-- 🤖 **Exploring AI/ML & Data Science**
+- 🧠 **DSA in C++**: daily grind · [DSA-Striver](https://github.com/Aatif-wani/DSA-Striver)
+- 🤖 **Deep learning**: PyTorch, CNNs and Transformers · [Python-Machine-Learning](https://github.com/Aatif-wani/Python-Machine-Learning)
+- 🌐 **Web apps**: Flask full-stack projects and React
+- 🗄️ **SQL & databases**: leveling up
 
 ### 🌱 Currently Learning
 
-| Topic                     | Status         |
-|----------------------------|---------------|
-| 🎓 Harvard CS50x            | ✅ Completed   |
-| 🌐 Flask Web Development    | ⚡ Advancing |
-| 🗄️ SQL Databases            | 🔥 Leveling Up   |
-| ⚙️ JavaScript               | 🧩 Refining & Scaling   |
-| 🔧 Git & GitHub             | 🔥 Leveling Up |
-| 🤖 Artificial Intelligence  | 🔄 In Progress |
+| Topic                        | Status                |
+| ---------------------------- | --------------------- |
+| 🎓 Harvard CS50x              | ✅ Completed          |
+| 🌐 Flask Web Development      | ✅ Built & Shipped    |
+| 🧠 DSA with C++               | ⚡ Daily Grind        |
+| 🗄️ SQL Databases              | 🔥 Leveling Up        |
+| ⚙️ JavaScript & React         | 🧩 Refining & Scaling |
+| 🤖 Deep Learning (PyTorch)    | 🔄 In Progress        |
+| 🔧 Git & GitHub               | 🔥 Leveling Up        |
 
 ---
 
-### 🏆 Certifications
+### 🏆 Highlights
 
 <div align="center">
-  <a href="https://cs50.harvard.edu/certificates/008d0ab9-8584-433b-93ac-e015f1907923">
-    <img src="https://img.shields.io/badge/CS50x-Certified-4ADE80?style=for-the-badge&logo=harvard&logoColor=white" />
-  </a>
-</div>
 
-- ✅ **CS50x: Introduction to Computer Science** — Harvard University, [View Certificate](https://cs50.harvard.edu/certificates/008d0ab9-8584-433b-93ac-e015f1907923)
+| 🥉 | 🎓 |
+| :---: | :---: |
+| **KATHE 2026** | **CS50x** |
+| 3rd place, English to Kashmiri translation challenge with Team Tabaq Ma:z | Harvard certificate |
+
+<a href="https://cs50.harvard.edu/certificates/008d0ab9-8584-433b-93ac-e015f1907923">
+  <img src="https://img.shields.io/badge/CS50x-Certified-4ADE80?style=for-the-badge&logo=harvard&logoColor=white" />
+</a>
+
+</div>
 
 ---
 
-### 🕌 Featured Project
+### 📌 Featured Projects
 
 <div align="center">
-  <a href="https://github.com/Aatif-wani/MosqueConnect">
-    <img src="https://img.shields.io/badge/MosqueConnect-CS50x_Final_Project-4ADE80?style=for-the-badge&logo=flask&logoColor=white" />
-  </a>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+#### 🕌 [MosqueConnect](https://github.com/Aatif-wani/MosqueConnect)
+*CS50x Final Project*
+
+Flask web app to follow mosque-specific prayer times; admins manage schedules and post announcements.
+
+- 🔐 Hashed passwords + session auth
+- 🕋 Live prayer times via Aladhan API, admin override
+- 👥 Many-to-many "follow a mosque" + claimable admin roles
+
+`Python` `Flask` `SQLite` `Bootstrap` `JavaScript`
+
+💻 [View source](https://github.com/Aatif-wani/MosqueConnect)
+
+</td>
+<td width="50%" valign="top">
+
+#### 💬 [WhatsApp Follow-up Assistant](https://github.com/Aatif-wani/whatsapp-followup-assistant)
+*Chrome Extension · Manifest V3*
+
+Tracks WhatsApp Web chats both ways: follow up on messages you sent, reply to ones you haven't answered.
+
+- 🔔 Two-way unanswered tracking
+- 🤖 AI reply drafts via OpenAI API
+- 📋 One-click insert or copy
+
+`TypeScript` `Chrome Extension` `Manifest V3`
+
+💻 [View source](https://github.com/Aatif-wani/whatsapp-followup-assistant)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+#### 🏛️ [SIH26108 · Tabaq Ma:z](https://github.com/Aatif-wani/sih26108-Tabaq-ma-z)
+*Team project*
+
+Semantic search engine that recommends the right **Indian Standards (BIS)** for a tender, so procurement teams skip manual digging.
+
+- 🔎 Semantic search instead of keyword matching
+
+`Python` `NLP` `Embeddings`
+
+💻 [View source](https://github.com/Aatif-wani/sih26108-Tabaq-ma-z)
+
+</td>
+<td width="50%" valign="top">
+
+#### 🗣️ [KATHE 2026 · English → Kashmiri](https://github.com/syedailha17-arch/english_kashmiri-mt)
+*🥉 3rd Place*
+
+Team Tabaq Ma:z built an English to Kashmiri translation pipeline with IndicTrans2 and hands-on evaluation.
+
+`Python` `IndicTrans2` `NLP`
+
+💻 [View source](https://github.com/syedailha17-arch/english_kashmiri-mt)
+
+</td>
+</tr>
+</table>
 </div>
 
-**[MosqueConnect](https://github.com/Aatif-wani/MosqueConnect)** — a Flask web app that helps users follow mosque-specific prayer times and lets mosque administrators manage schedules and post announcements. Built as my CS50x final project.
-
-- 🔐 Secure auth with hashed passwords & session management
-- 🕋 Live prayer times via the Aladhan API, with admin override support
-- 👥 Many-to-many "follow a mosque" system + claimable admin roles
-- 🛠️ Python · Flask · SQLite · Bootstrap · JavaScript
-
- · 💻 [View source](https://github.com/Aatif-wani/MosqueConnect)
-
----
 ---
 
-### 💬 Featured Project
-
-**[WhatsApp Follow-up Assistant](https://github.com/Aatif-wani/whatsapp-followup-assistant)** — a Chrome Extension (Manifest V3) that tracks WhatsApp Web conversations in both directions, reminding you to follow up on unanswered messages you sent and to reply to messages you haven't answered.
-
-- 🔔 Tracks unanswered messages in both directions
-- 🤖 AI-generated reply drafts using OpenAI's API
-- 📋 One-click insert into chat or copy to clipboard
-- 🛠️ TypeScript · Chrome Extension · Manifest V3
-
-· 💻 [View source](https://github.com/Aatif-wani/whatsapp-followup-assistant)
-
- ### 🎯 My Coding Journey
+### 🎯 My Coding Journey
 
 > *Every expert was once a beginner. This is where mine starts.*
 
-| Milestone                    | Progress             | Status         |
-| ----------------------------- | --------------------- | -------------- |
-| Learned Python fundamentals   | `▰▰▰▰▰▰▰▰▰▰` | **DONE**       |
-| Completed CS50x (Harvard)     | `▰▰▰▰▰▰▰▰▰▰` | **DONE**       |
-| Built first Flask web app     | `▰▰▰▰▰▰▰▰▰▰` | **DONE**       |
-| Mastered SQL & Databases      | `▰▰▰▰▰▰▰▱▱▱` | **IN PROGRESS**|
-| First open-source contribution| `▰▰▱▱▱▱▱▱▱▱` | **UPCOMING**   |
-| AI and ML engineering         | `▰▱▱▱▱▱▱▱▱▱` | **UPCOMING**   |
-| Landed first internship       | `▱▱▱▱▱▱▱▱▱▱` | **GOAL**       |
-| Dive into Family Business     | `▱▱▱▱▱▱▱▱▱▱` | **UPCOMING**   |
+| Milestone                        | Progress       | Status          |
+| -------------------------------- | -------------- | --------------- |
+| Learned Python fundamentals      | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
+| Completed CS50x (Harvard)        | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
+| Built first Flask web app        | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
+| Shipped a Chrome extension       | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
+| 3rd place at KATHE 2026          | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
+| Studied SQL & how databases work | `▰▰▰▰▰▰▰▰▰▰` | **DONE**        |
+| Leveling up SQL databases        | `▰▰▰▰▰▰▰▱▱▱` | **IN PROGRESS** |
+| DSA in C++                       | `▰▰▱▱▱▱▱▱▱▱` | **DAILY GRIND** |
+| Deep learning with PyTorch       | `▰▱▱▱▱▱▱▱▱▱` | **UPCOMING**    |
+| First open-source contribution   | `▰▰▱▱▱▱▱▱▱▱` | **UPCOMING**    |
 
-### 💭 Quote of the Day
+---
+
+### 🔥 Contributions & Streak
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" />
+  <img src="https://streak-stats.demolab.com?user=Aatif-wani&background=0b1f2a&ring=14b8a6&fire=2dd4bf&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=2dd4bf&sideLabels=94a3b8&dates=94a3b8&stroke=134e4a&border_radius=12" width="480" alt="Contribution streak" />
 </div>
 
+<div align="center">
+  <img src="./profile/contributions.svg" width="90%" alt="Daily contributions" />
+</div>
+
+---
 
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aatif-wani&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" width="49%" />
-  <img src="https://streak-stats.demolab.com?user=Aatif-wani&theme=tokyonight&hide_border=true" width="49%" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aatif-wani&bg_color=1a1b27&color=60a5fa&line=3b82f6&point=1d4ed8&hide_border=true" width="98%" />
+  <img src="./profile/stats.svg" width="48%" alt="GitHub stats" />
+  <img src="./profile/top-langs.svg" width="48%" alt="Top languages" />
 </div>
 
 ---
 
 ### 🤝 Connect With Me
 
+<div align="center">
 <p>
-  <a href="https://linkedin.com/in/aatif-wani-57661737b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/aatif-wani-57661737b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;&nbsp;&nbsp;
   <a href="https://github.com/Aatif-wani"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:aatifwani20@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
----
-
-<div align="center">
-
 ### ✨ *"Learn. Build. Improve. Repeat."* ✨
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=14&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=500&lines=Code.+Create.+Contribute.+Make+an+Impact.;Building+one+project+at+a+time+%F0%9F%9A%80;Open+to+collaborations+%26+internships+%F0%9F%A4%9D" />
-
-![Profile Views](https://komarev.com/ghpvc/?username=Aatif-wani&color=blueviolet&style=for-the-badge&label=Profile+Views)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&duration=3000&pause=1000&color=14B8A6&center=true&vCenter=true&width=560&lines=Code.+Create.+Contribute.+Make+an+Impact.;Building+one+project+at+a+time+%F0%9F%9A%80;Open+to+collaborations+%F0%9F%A4%9D" alt="Footer typing animation" />
 
 </div>
 
-[![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,50:2563eb,100:60a5fa&height=150&section=footer&animation=fadeIn)](https://github.com/Aatif-wani)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0b1f2a,50:134e4a,100:0f766e&height=220&section=footer&animation=twinkling" alt="Footer" />
