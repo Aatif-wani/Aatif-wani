@@ -1,0 +1,108 @@
+name: Stats Cards
+
+on:
+  schedule:
+    - cron: "0 1 * * *"   # daily
+  workflow_dispatch:       # manual run from the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Make output folder
+        run: mkdir -p profile
+
+      - name: Generate stats card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=${{ github.repository_owner }}&show_icons=true&hide_border=true&border_radius=12&bg_color=0b1f2a&title_color=2dd4bf&text_color=cbd5e1&icon_color=14b8a6&ring_color=14b8a6
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate top languages card
+        uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=${{ github.repository_owner }}&layout=donut&langs_count=6&hide_border=true&border_radius=12&bg_color=0b1f2a&title_color=2dd4bf&text_color=cbd5e1
+          path: profile/top-langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate contribution graph
+        env:
+          GH_USER: ${{ github.repository_owner }}
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os, json, datetime, urllib.request
+
+          user = os.environ["GH_USER"]
+          if os.environ.get("MOCK"):
+              import random
+              random.seed(4)
+              start = datetime.date.today() - datetime.timedelta(days=364)
+              start -= datetime.timedelta(days=(start.weekday() + 1) % 7)
+              weeks, total = [], 0
+              for w in range(53):
+                  days = []
+                  for d in range(7):
+                      dt = start + datetime.timedelta(days=w * 7 + d)
+                      if dt > datetime.date.today():
+                          continue
+                      c = random.choice([0, 0, 0, 1, 2, 4, 7, 12])
+                      total += c
+                      lvl = ["NONE", "FIRST_QUARTILE", "SECOND_QUARTILE", "THIRD_QUARTILE", "FOURTH_QUARTILE"][0 if c == 0 else 1 if c < 2 else 2 if c < 5 else 3 if c < 8 else 4]
+                      days.append({"date": dt.isoformat(), "contributionCount": c, "contributionLevel": lvl})
+                  weeks.append({"contributionDays": days})
+          else:
+              q = "query($l:String!){user(login:$l){contributionsCollection{contributionCalendar{totalContributions weeks{contributionDays{date contributionCount contributionLevel}}}}}}"
+              req = urllib.request.Request(
+                  "https://api.github.com/graphql",
+                  data=json.dumps({"query": q, "variables": {"l": user}}).encode(),
+                  headers={"Authorization": "Bearer " + os.environ["GH_TOKEN"], "Content-Type": "application/json", "User-Agent": "contrib-graph"},
+              )
+              cal = json.load(urllib.request.urlopen(req))["data"]["user"]["contributionsCollection"]["contributionCalendar"]
+              weeks, total = cal["weeks"], cal["totalContributions"]
+
+          colors = {"NONE": "#2d333b", "FIRST_QUARTILE": "#0e4429", "SECOND_QUARTILE": "#006d32", "THIRD_QUARTILE": "#26a641", "FOURTH_QUARTILE": "#39d353"}
+          S, G, L, T = 11, 3, 34, 52
+          W, H = L + len(weeks) * (S + G) + 16, T + 7 * (S + G) + 38
+          out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="Segoe UI,Helvetica,Arial,sans-serif">']
+          out.append(f'<text x="{L}" y="22" font-size="14" fill="#adbac7">{total} contributions in the last year</text>')
+          for i, name in enumerate(["Mon", "Wed", "Fri"]):
+              out.append(f'<text x="0" y="{T + (1 + 2 * i) * (S + G) + 9}" font-size="10" fill="#768390">{name}</text>')
+          last = -9
+          for wi, wk in enumerate(weeks):
+              days = wk["contributionDays"]
+              if days:
+                  d0 = datetime.date.fromisoformat(days[0]["date"])
+                  if d0.day <= 7 and wi - last >= 3:
+                      out.append(f'<text x="{L + wi * (S + G)}" y="{T - 8}" font-size="10" fill="#768390">{d0.strftime("%b")}</text>')
+                      last = wi
+              for d in days:
+                  wd = (datetime.date.fromisoformat(d["date"]).weekday() + 1) % 7
+                  n = d["contributionCount"]
+                  out.append(f'<rect x="{L + wi * (S + G)}" y="{T + wd * (S + G)}" width="{S}" height="{S}" rx="2" fill="{colors[d["contributionLevel"]]}"><title>{n} contributions on {d["date"]}</title></rect>')
+          lx = W - 16 - 5 * (S + G) - 70
+          out.append(f'<text x="{lx}" y="{H - 10}" font-size="10" fill="#768390">Less</text>')
+          for i, k in enumerate(colors):
+              out.append(f'<rect x="{lx + 28 + i * (S + G)}" y="{H - 19}" width="{S}" height="{S}" rx="2" fill="{colors[k]}"/>')
+          out.append(f'<text x="{lx + 32 + 5 * (S + G)}" y="{H - 10}" font-size="10" fill="#768390">More</text>')
+          out.append("</svg>")
+          os.makedirs("profile", exist_ok=True)
+          open("profile/contributions.svg", "w").write("\n".join(out))
+          print("wrote profile/contributions.svg", W, H)
+          PY
+
+      - name: Commit cards
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile/*.svg
+          git diff --cached --quiet || git commit -m "Update stats cards"
+          git push
