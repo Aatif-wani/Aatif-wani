@@ -24,7 +24,7 @@
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1f2a,25:0f766e,50:5eead4,75:0f766e,100:0b1f2a&height=2" alt="" />
 
 ### 🧑‍💻 About Me
 
@@ -50,7 +50,7 @@ class AatifWani:
         return "Learn. Build. Improve. Repeat."
 ```
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1f2a,25:0f766e,50:5eead4,75:0f766e,100:0b1f2a&height=2" alt="" />
 
 ### 🛠️ Tech Stack
 
@@ -58,7 +58,7 @@ class AatifWani:
   <img src="https://skillicons.dev/icons?i=py,cpp,c,js,ts,flask,react,pytorch,numpy,sqlite,html,css,git,github,linux,vscode&theme=dark&perline=8" alt="Tech stack" />
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1f2a,25:0f766e,50:5eead4,75:0f766e,100:0b1f2a&height=2" alt="" />
 
 ### 🚀 Currently Working On
 
@@ -79,7 +79,7 @@ class AatifWani:
 | 🤖 Deep Learning (PyTorch)    | 🔄 In Progress        |
 | 🔧 Git & GitHub               | 🔥 Leveling Up        |
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1f2a,25:0f766e,50:5eead4,75:0f766e,100:0b1f2a&height=2" alt="" />
 
 ### 🏆 Highlights
 
@@ -96,7 +96,7 @@ class AatifWani:
 
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1f2a,25:0f766e,50:5eead4,75:0f766e,100:0b1f2a&height=2" alt="" />
 
 ### 📌 Featured Projects
 
@@ -167,7 +167,7 @@ Team Tabaq Ma:z built an English to Kashmiri translation pipeline with IndicTran
 </table>
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1f2a,25:0f766e,50:5eead4,75:0f766e,100:0b1f2a&height=2" alt="" />
 
 ### 🎯 My Coding Journey
 
@@ -177,7 +177,7 @@ Team Tabaq Ma:z built an English to Kashmiri translation pipeline with IndicTran
   <img src="./profile/journey.svg" width="92%" alt="My coding journey" />
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1f2a,25:0f766e,50:5eead4,75:0f766e,100:0b1f2a&height=2" alt="" />
 
 ### 🔥 Contributions & Streak
 
@@ -189,7 +189,7 @@ Team Tabaq Ma:z built an English to Kashmiri translation pipeline with IndicTran
   <img src="./profile/activity.svg" width="92%" alt="Daily contributions" />
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1f2a,25:0f766e,50:5eead4,75:0f766e,100:0b1f2a&height=2" alt="" />
 
 ### 📊 GitHub Stats
 
@@ -198,7 +198,7 @@ Team Tabaq Ma:z built an English to Kashmiri translation pipeline with IndicTran
   <img src="./profile/top-langs.svg" width="48%" alt="Top languages" />
 </div>
 
----
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0b1f2a,25:0f766e,50:5eead4,75:0f766e,100:0b1f2a&height=2" alt="" />
 
 ### 🤝 Connect With Me
 
